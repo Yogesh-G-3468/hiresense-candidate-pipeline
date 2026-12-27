@@ -1,0 +1,214 @@
+{
+  "entity_resolution": {
+    "candidate_pairs": 188340,
+    "test_true_pairs": 2834,
+    "blocking_recall": 0.9813,
+    "matchers": {
+      "rules_baseline": {
+        "threshold": 0.5,
+        "held_out_test": {
+          "records": 5981,
+          "true_pairs": 2834,
+          "pred_pairs": 2198,
+          "tp": 2188,
+          "fp": 10,
+          "fn": 646,
+          "pairwise_precision": 0.9955,
+          "pairwise_recall": 0.7721,
+          "pairwise_f1": 0.8696,
+          "bcubed_precision": 0.999,
+          "bcubed_recall": 0.9047,
+          "bcubed_f1": 0.9495,
+          "homonym_false_merges": 10,
+          "seeded_homonym_false_merges": 2
+        },
+        "overall": {
+          "records": 10026,
+          "true_pairs": 4814,
+          "pred_pairs": 3762,
+          "tp": 3705,
+          "fp": 57,
+          "fn": 1109,
+          "pairwise_precision": 0.9848,
+          "pairwise_recall": 0.7696,
+          "pairwise_f1": 0.864,
+          "bcubed_precision": 0.9968,
+          "bcubed_recall": 0.9035,
+          "bcubed_f1": 0.9479
+        }
+      },
+      "fellegi_sunter_em": {
+        "threshold": 0.72,
+        "held_out_test": {
+          "records": 5981,
+          "true_pairs": 2834,
+          "pred_pairs": 2221,
+          "tp": 2211,
+          "fp": 10,
+          "fn": 623,
+          "pairwise_precision": 0.9955,
+          "pairwise_recall": 0.7802,
+          "pairwise_f1": 0.8748,
+          "bcubed_precision": 0.9989,
+          "bcubed_recall": 0.9064,
+          "bcubed_f1": 0.9504,
+          "homonym_false_merges": 11,
+          "seeded_homonym_false_merges": 1
+        },
+        "overall": {
+          "records": 10026,
+          "true_pairs": 4814,
+          "pred_pairs": 3795,
+          "tp": 3745,
+          "fp": 50,
+          "fn": 1069,
+          "pairwise_precision": 0.9868,
+          "pairwise_recall": 0.7779,
+          "pairwise_f1": 0.87,
+          "bcubed_precision": 0.9971,
+          "bcubed_recall": 0.905,
+          "bcubed_f1": 0.9488
+        }
+      },
+      "hybrid_logistic_ml": {
+        "threshold": 0.49,
+        "held_out_test": {
+          "records": 5981,
+          "true_pairs": 2834,
+          "pred_pairs": 2761,
+          "tp": 2712,
+          "fp": 49,
+          "fn": 122,
+          "pairwise_precision": 0.9823,
+          "pairwise_recall": 0.957,
+          "pairwise_f1": 0.9694,
+          "bcubed_precision": 0.9951,
+          "bcubed_recall": 0.9817,
+          "bcubed_f1": 0.9883,
+          "homonym_false_merges": 52,
+          "seeded_homonym_false_merges": 0
+        },
+        "overall": {
+          "records": 10026,
+          "true_pairs": 4814,
+          "pred_pairs": 4729,
+          "tp": 4593,
+          "fp": 136,
+          "fn": 221,
+          "pairwise_precision": 0.9712,
+          "pairwise_recall": 0.9541,
+          "pairwise_f1": 0.9626,
+          "bcubed_precision": 0.9919,
+          "bcubed_recall": 0.9807,
+          "bcubed_f1": 0.9862
+        }
+      }
+    }
+  },
+  "extraction": {
+    "dev": {
+      "split": "dev",
+      "gold_records": 40,
+      "scored_records": 40,
+      "missing_records": 0,
+      "overall_field_accuracy": 0.8857,
+      "per_field_accuracy": {
+        "name": 0.875,
+        "city": 0.95,
+        "company": 1.0,
+        "title": 0.95,
+        "seniority": 0.7,
+        "skills": 0.925,
+        "years_experience": 0.8
+      },
+      "unsupported_values": 1,
+      "absent_gold_slots": 33,
+      "unsupported_value_rate": 0.0303,
+      "verbatim_grounding_rate": 1.0,
+      "injection_blocked": 8,
+      "injection_total": 8
+    },
+    "test": {
+      "split": "test",
+      "gold_records": 20,
+      "scored_records": 20,
+      "missing_records": 0,
+      "overall_field_accuracy": 0.9214,
+      "per_field_accuracy": {
+        "name": 0.9,
+        "city": 1.0,
+        "company": 1.0,
+        "title": 0.85,
+        "seniority": 0.85,
+        "skills": 0.95,
+        "years_experience": 0.9
+      },
+      "unsupported_values": 0,
+      "absent_gold_slots": 17,
+      "unsupported_value_rate": 0.0,
+      "verbatim_grounding_rate": 1.0,
+      "injection_blocked": 4,
+      "injection_total": 4
+    },
+    "all": {
+      "split": "all",
+      "gold_records": 60,
+      "scored_records": 60,
+      "missing_records": 0,
+      "overall_field_accuracy": 0.8976,
+      "per_field_accuracy": {
+        "name": 0.8833,
+        "city": 0.9667,
+        "company": 1.0,
+        "title": 0.9167,
+        "seniority": 0.75,
+        "skills": 0.9333,
+        "years_experience": 0.8333
+      },
+      "unsupported_values": 1,
+      "absent_gold_slots": 50,
+      "unsupported_value_rate": 0.02,
+      "verbatim_grounding_rate": 1.0,
+      "injection_blocked": 12,
+      "injection_total": 12
+    }
+  },
+  "search": {
+    "queries": 10,
+    "k": 10,
+    "modes": {
+      "lexical": {
+        "precision_at_5": 0.84,
+        "precision_at_10": 0.815,
+        "mrr": 0.86,
+        "ndcg_at_10": 0.8109
+      },
+      "vector": {
+        "precision_at_5": 0.64,
+        "precision_at_10": 0.63,
+        "mrr": 0.625,
+        "ndcg_at_10": 0.6073
+      },
+      "hybrid": {
+        "precision_at_5": 0.88,
+        "precision_at_10": 0.83,
+        "mrr": 0.85,
+        "ndcg_at_10": 0.8372
+      }
+    }
+  },
+  "thresholds": {
+    "er_min_precision": 0.94,
+    "er_min_recall": 0.9,
+    "er_min_f1": 0.92,
+    "er_max_seeded_homonym_false_merges": 0,
+    "er_max_homonym_false_merges": 60,
+    "er_must_beat_rules_f1": true,
+    "extraction_min_field_accuracy": 0.85,
+    "extraction_max_unsupported_rate": 0.05,
+    "extraction_min_grounding_rate": 0.95,
+    "search_min_ndcg_at_10": 0.75
+  },
+  "gate_passed": true,
+  "violations": []
+}

@@ -1,0 +1,103 @@
+{
+  "candidate_pairs": 178740,
+  "test_true_pairs": 2834,
+  "blocking_recall": 0.8737,
+  "matchers": {
+    "rules_baseline": {
+      "threshold": 0.5,
+      "held_out_test": {
+        "records": 5981,
+        "true_pairs": 2834,
+        "pred_pairs": 2040,
+        "tp": 2036,
+        "fp": 4,
+        "fn": 798,
+        "pairwise_precision": 0.998,
+        "pairwise_recall": 0.7184,
+        "pairwise_f1": 0.8355,
+        "bcubed_precision": 0.9994,
+        "bcubed_recall": 0.8877,
+        "bcubed_f1": 0.9402,
+        "homonym_false_merges": 4
+      },
+      "overall": {
+        "records": 10026,
+        "true_pairs": 4814,
+        "pred_pairs": 3482,
+        "tp": 3431,
+        "fp": 51,
+        "fn": 1383,
+        "pairwise_precision": 0.9854,
+        "pairwise_recall": 0.7127,
+        "pairwise_f1": 0.8271,
+        "bcubed_precision": 0.997,
+        "bcubed_recall": 0.8853,
+        "bcubed_f1": 0.9379
+      }
+    },
+    "fellegi_sunter_em": {
+      "threshold": 0.72,
+      "held_out_test": {
+        "records": 5981,
+        "true_pairs": 2834,
+        "pred_pairs": 1806,
+        "tp": 1803,
+        "fp": 3,
+        "fn": 1031,
+        "pairwise_precision": 0.9983,
+        "pairwise_recall": 0.6362,
+        "pairwise_f1": 0.7772,
+        "bcubed_precision": 0.9996,
+        "bcubed_recall": 0.8502,
+        "bcubed_f1": 0.9189,
+        "homonym_false_merges": 3
+      },
+      "overall": {
+        "records": 10026,
+        "true_pairs": 4814,
+        "pred_pairs": 3076,
+        "tp": 3053,
+        "fp": 23,
+        "fn": 1761,
+        "pairwise_precision": 0.9925,
+        "pairwise_recall": 0.6342,
+        "pairwise_f1": 0.7739,
+        "bcubed_precision": 0.9987,
+        "bcubed_recall": 0.8491,
+        "bcubed_f1": 0.9179
+      }
+    },
+    "hybrid_logistic_ml": {
+      "threshold": 0.45,
+      "held_out_test": {
+        "records": 5981,
+        "true_pairs": 2834,
+        "pred_pairs": 2430,
+        "tp": 2393,
+        "fp": 37,
+        "fn": 441,
+        "pairwise_precision": 0.9848,
+        "pairwise_recall": 0.8444,
+        "pairwise_f1": 0.9092,
+        "bcubed_precision": 0.9958,
+        "bcubed_recall": 0.9452,
+        "bcubed_f1": 0.9699,
+        "homonym_false_merges": 39
+      },
+      "overall": {
+        "records": 10026,
+        "true_pairs": 4814,
+        "pred_pairs": 4112,
+        "tp": 4019,
+        "fp": 93,
+        "fn": 795,
+        "pairwise_precision": 0.9774,
+        "pairwise_recall": 0.8349,
+        "pairwise_f1": 0.9005,
+        "bcubed_precision": 0.9938,
+        "bcubed_recall": 0.9417,
+        "bcubed_f1": 0.9671
+      }
+    }
+  }
+}

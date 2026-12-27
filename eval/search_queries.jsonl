@@ -1,0 +1,10 @@
+{"query": "senior Java engineers in Bengaluru Kafka", "criteria": {"city": "bengaluru", "seniority": "senior", "skills": ["java", "kafka"]}}
+{"query": "backend JVM Spring Boot architect Bangalore", "criteria": {"city": "bengaluru", "skills": ["java", "spring boot"]}}
+{"query": "PyTorch RAG LLM machine learning engineer", "criteria": {"skills": ["pytorch", "rag"]}}
+{"query": "React TypeScript frontend developer Next.js", "criteria": {"skills": ["react", "typescript"]}}
+{"query": "k8s Terraform SRE platform engineer", "criteria": {"skills": ["kubernetes", "terraform"]}}
+{"query": "Airflow dbt Snowflake data pipeline engineer", "criteria": {"skills": ["airflow", "snowflake"]}}
+{"query": "fintech payments Go Redis microservices", "criteria": {"skills": ["go", "redis"]}}
+{"query": "Kotlin Android Swift mobile developer", "criteria": {"skills": ["kotlin", "android"]}}
+{"query": "Senior Data Engineer Mumbai Spark", "criteria": {"city": "mumbai", "seniority": "senior", "skills": ["apache spark"]}}
+{"query": "Staff Principal Technical Lead Kubernetes AWS", "criteria": {"seniority": "lead", "skills": ["kubernetes", "aws"]}}

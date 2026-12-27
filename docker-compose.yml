@@ -1,0 +1,40 @@
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.7-pg17
+    container_name: hiresense-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-hiresense}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-hiresense}
+      POSTGRES_DB: ${POSTGRES_DB:-hiresense}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts/init_pg.sql:/docker-entrypoint-initdb.d/01_init_pg.sql:ro
+    shm_size: 512mb
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hiresense -d hiresense"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  s3:
+    # Apache 2.0 S3-compatible object storage (replaces deprecated/removed minio/minio images).
+    # Exposes S3 API on port 9000; HireSense's Boto3S3Store creates the bucket automatically.
+    image: chrislusf/seaweedfs:latest
+    container_name: hiresense-s3
+    command: ["server", "-dir=/data", "-s3", "-s3.port=9000"]
+    ports:
+      - "9000:9000"
+      - "9333:9333"
+    volumes:
+      - s3data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:9333/cluster/status >/dev/null 2>&1 || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pgdata:
+  s3data:

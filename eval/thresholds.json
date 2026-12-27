@@ -1,0 +1,12 @@
+{
+  "er_min_precision": 0.94,
+  "er_min_recall": 0.90,
+  "er_min_f1": 0.92,
+  "er_max_seeded_homonym_false_merges": 0,
+  "er_max_homonym_false_merges": 60,
+  "er_must_beat_rules_f1": true,
+  "extraction_min_field_accuracy": 0.85,
+  "extraction_max_unsupported_rate": 0.05,
+  "extraction_min_grounding_rate": 0.95,
+  "search_min_ndcg_at_10": 0.75
+}
